@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas subject line checker</title>
+  <meta name="description" content="Check and compare Christmas email subject lines: length on a phone, spammy words, shouting, emoji, stock festive phrases and preview text.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Christmas subject line checker</h1>
+      <p class="tagline">December inboxes are the most crowded of the year. Type two versions of a subject line to see how each looks on a phone, what might trip a spam filter, and which one is likely to read better.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="examples" id="examples">Try an example:</div>
+    <div class="versions" id="versions"></div>
+    <section class="card verdict" id="verdict" aria-live="polite"><p></p></section>
+    <footer>
+      Scores come from rules of thumb used in email marketing: phone inboxes show about 40 characters, spam filters distrust words like “free” and lines in capitals, and one emoji is plenty.
+      They are not a prediction of open rates. The real answer comes from an A/B test on your own list.
+      Everything runs in your browser; nothing you type is sent anywhere.
+    </footer>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
